@@ -1,29 +1,42 @@
 
-AskMe — Question of the Day
+AskMe — Daily Prompt App
 
-AskMe is a lightweight web application built with Python and Flask where users can submit questions or ideas, and an administrator reviews and moderates them before they appear on the main page.
+A simple web platform built with Flask where visitors suggest thought-provoking questions and an administrator reviews them before public release.
 
-Key Features
+Screenshots
 
-• Random Question Display: Shows a random approved question/idea on the home page.
-• User Submissions: Simple form allowing visitors to submit new ideas for review.
-• Admin Moderation Panel: Dedicated interface to approve (move to the main table) or reject pending submissions.
 
-Tech Stack
+Home View
+<img width="1318" height="677" alt="image" src="https://github.com/user-attachments/assets/f45622b2-fe56-4b92-8fcc-235fc384936d" />
 
-• Backend: Python, Flask, Flask-SQLAlchemy
-• Database: SQLite
-• Frontend: HTML5, Bootstrap 5, Jinja2 Templates
+Submit Form
+<img width="1191" height="584" alt="image" src="https://github.com/user-attachments/assets/17475c98-43e1-4020-9644-6b1296ce9782" />
 
-Installation & Setup
+Moderation Panel
+<img width="1518" height="716" alt="image" src="https://github.com/user-attachments/assets/7333dc5e-27ba-44e7-8813-3f4af4a7fcb2" />
 
-1. Clone the repository:bash
+Core Features
+
+• Featured Prompt: Picks and shows one approved question at random on the landing page.
+• Public Submission: Clean form for guests to propose new prompts for review.
+• Approval Queue: Private dashboard for publishing or removing incoming ideas.
+
+Technologies Used
+
+• Server: Python, Flask, SQLAlchemy
+• Storage: SQLite
+• UI: HTML5, Bootstrap 5, Jinja2
+
+Local Setup
+
+1. Download the code:bash
 git clone https://github.com/vbohun/askme.git
 cd askme
-2. Install dependencies:bash
+
+2. Install packages:bash
 pip install -r requirements.txt
 
-3. Run the application:bash
+3. Launch the server:bash
 python app.py
 
-Open your browser and go to http://127.0.0.1:5000.
+Visit http://127.0.0.1:5000 in your browser.
